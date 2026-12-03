@@ -349,6 +349,8 @@ public:
 	bool validateChannelName(const QString &name);
 	bool validateUserName(const QString &name);
 
+	bool validateGroupACL(const QString &group, const QSet< QString > &allgroups);
+
 	bool checkDecrypt(ServerUser *u, const unsigned char *encrypted, unsigned char *plain, unsigned int cryptlen);
 
 	/// Associates a user with the UDP source address their packets are currently arriving
